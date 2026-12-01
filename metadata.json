@@ -1,0 +1,6 @@
+{
+  "name": "Hearthside Christmas",
+  "description": "A cozy interactive Christmas decorating game where you bring a tree, ornaments, and a full nativity creche from storage to transform a living room for the holidays.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
